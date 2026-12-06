@@ -1,0 +1,35 @@
+{
+    "name": "SampleGame",
+    "version": "0.1.0",
+    "engineAssociation": "5.4",
+    "defaultMap": "/Game/Maps/Main",
+    "modules": [
+        "Engine.Core",
+        "RCAN.RGT",
+        "RCAN.RCSR",
+        "RCAN.RCFG",
+        "RCAN.RCNI",
+        "RCAN.RCPS",
+        "RCAN.RCWT",
+        "RCAN.RCAT",
+        "RCAN.RCMT",
+        "RCAN.RCPT",
+        "Editor.UI",
+        "Editor.Viewport",
+        "Editor.ContentBrowser",
+        "Editor.PerformanceMonitor",
+        "Editor.Assistant",
+        "Editor.BuildManager"
+    ],
+    "targetPlatforms": ["Windows"],
+    "contentPaths": ["/Game", "/RCAN/Content"],
+    "qualityProfile": "High",
+    "rendering": {
+        "lumen": true,
+        "nanite": true,
+        "rayTracing": false,
+        "pathTracing": false,
+        "frameGeneration": false,
+        "upscalerQuality": 3
+    }
+}

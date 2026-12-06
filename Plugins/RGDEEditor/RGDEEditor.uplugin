@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "RGDE Editor",
+	"Description": "RGDE ana editor kabugu: koyu metalik RCAN temasi, paneller ve RCAN AI Assistant.",
+	"Category": "RCAN Games",
+	"CreatedBy": "RCAN Games",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Type": "Editor",
+	"Modules": [
+		{
+			"Name": "RGDEEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

@@ -1,0 +1,30 @@
+# Unreal Engine ciktilari
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/Packaged/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.xcodeproj
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Motor-bagimsiz cekirdek ciktilari (yeniden uretilir)
+Build/Native/
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.pdb
+
+# Isletim sistemi
+.DS_Store
+Thumbs.db

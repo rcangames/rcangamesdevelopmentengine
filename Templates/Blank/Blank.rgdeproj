@@ -1,0 +1,24 @@
+{
+    "name": "Blank",
+    "version": "0.1.0",
+    "engineAssociation": "5.4",
+    "defaultMap": "/Game/Maps/Main",
+    "modules": [
+        "Engine.Core",
+        "Editor.UI",
+        "Editor.Viewport",
+        "Editor.ContentBrowser",
+        "Editor.BuildManager"
+    ],
+    "targetPlatforms": ["Windows"],
+    "contentPaths": ["/Game"],
+    "qualityProfile": "Medium",
+    "rendering": {
+        "lumen": true,
+        "nanite": true,
+        "rayTracing": false,
+        "pathTracing": false,
+        "frameGeneration": false,
+        "upscalerQuality": 2
+    }
+}
